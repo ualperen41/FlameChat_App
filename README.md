@@ -9,6 +9,13 @@ Gerçek zamanlı, çok odalı bir sohbet uygulaması. React, Tailwind CSS v4 ve 
 
 ---
 
+## Ekran Görüntüsü
+
+![](flamechat.gif)
+
+
+---
+
 ## ✨ Özellikler
 
 - 🔐 **Authentication** — Email/şifre ile kayıt ve giriş

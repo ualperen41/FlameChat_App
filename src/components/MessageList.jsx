@@ -1,9 +1,14 @@
-import React, { useEffect, useRef } from "react";
+import { useEffect, useRef } from "react";
+import { remove, ref } from "firebase/database";
+import { db } from "../firebase/config";
 import { useMessages } from "../hooks/useMessages";
+import { motion, AnimatePresence } from "framer-motion";
 import toast from "react-hot-toast";
-import { AnimatePresence } from "framer-motion";
-import { button, div } from "framer-motion/client";
-
+const getHue = (str) => {
+  let h = 0;
+  for (let i = 0; i < str.length; i++) h = str.charCodeAt(i) + ((h << 5) - h);
+  return Math.abs(h) % 360;
+};
 const MessageList = ({ room, currentUser }) => {
   const messages = useMessages(room);
   const bottomRef = useRef(null);

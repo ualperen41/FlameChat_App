@@ -15,13 +15,3 @@ const firebaseConfig = {
 const app = initializeApp(firebaseConfig);
 export const auth = getAuth(app);
 export const db = getDatabase(app);
-```
-
----
-
-### 🔧 Tailmat #3 — .gitignore Kontrol Et
-
-`.gitignore` dosyasını aç, `.env` satırı var mı kontrol et. Yoksa ekle:
-```
-.env
-.env.local
